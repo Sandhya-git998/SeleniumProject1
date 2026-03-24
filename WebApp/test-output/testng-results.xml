@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="3" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-18T08:13:43 MST" name="Default suite" finished-at="2026-02-18T08:13:43 MST" duration-ms="57">
+    <groups>
+    </groups>
+    <test started-at="2026-02-18T08:13:43 MST" name="Default test" finished-at="2026-02-18T08:13:43 MST" duration-ms="57">
+      <class name="TESTNG.Tng">
+        <test-method is-config="true" signature="pre_req()[pri:0, instance:TESTNG.Tng@3349e9bb]" started-at="2026-02-18T08:13:43 MST" name="pre_req" finished-at="2026-02-18T08:13:43 MST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pre_req -->
+        <test-method signature="tc001()[pri:0, instance:TESTNG.Tng@3349e9bb]" started-at="2026-02-18T08:13:43 MST" name="tc001" finished-at="2026-02-18T08:13:43 MST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc001 -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:TESTNG.Tng@3349e9bb]" started-at="2026-02-18T08:13:43 MST" name="logout" finished-at="2026-02-18T08:13:43 MST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="pre_req()[pri:0, instance:TESTNG.Tng@3349e9bb]" started-at="2026-02-18T08:13:43 MST" name="pre_req" finished-at="2026-02-18T08:13:43 MST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pre_req -->
+        <test-method signature="tc002()[pri:1, instance:TESTNG.Tng@3349e9bb]" started-at="2026-02-18T08:13:43 MST" name="tc002" finished-at="2026-02-18T08:13:43 MST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc002 -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:TESTNG.Tng@3349e9bb]" started-at="2026-02-18T08:13:43 MST" name="logout" finished-at="2026-02-18T08:13:43 MST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+      </class> <!-- TESTNG.Tng -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
